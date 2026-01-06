@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/API/OrderProcessing.API.csproj" />
+    <Project Path="src/Core/OrderProcessing.Core.csproj" />
+    <Project Path="src/Infrastructure/OrderProcessing.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/UnitTests/OrderProcessing.UnitTests.csproj" />
+  </Folder>
+</Solution>
